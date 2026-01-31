@@ -1,0 +1,20 @@
+
+*{
+    color:pink;
+}
+/* #headingOne{
+    color:blue;
+}
+#headingtwo{
+    color:brown;
+}
+#headingthree{
+    color:chartreuse;
+} */
+p{
+    text-align: center;
+    text-decoration:black underline;
+}
+p{
+    font-size: 3px;
+}

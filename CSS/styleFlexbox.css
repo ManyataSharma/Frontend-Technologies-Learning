@@ -1,0 +1,35 @@
+body{
+    text-align: center;
+}
+div{
+    width: 100px;
+    height: 100px;
+    display:inline-block;
+    border: 2px solid black;
+}
+#container{
+    width:600px;
+    height:600px;
+    display:flex;
+    flex-direction:row;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-content:centre;
+    
+}
+#box1{
+    background-color: aqua;
+}
+#box2{
+    background-color: pink;
+}
+#box3{
+    background-color: indianred;
+}
+
+#box4{
+    background-color:slateblue;
+}
+#box5{
+    background-color: yellow;
+}

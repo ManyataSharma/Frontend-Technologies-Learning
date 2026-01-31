@@ -1,0 +1,25 @@
+#green{
+    height:300px;
+    width:100px;
+    background-color: black;
+
+}
+
+#h1{
+    height:100px;
+    width:100px;
+    background-color: red;
+    border-radius: 50%;
+}
+#h2{
+    height:100px;
+    width:100px;
+    background-color: yellow;
+    border-radius: 50%;
+}
+#h3{
+    height:100px;
+    width:100px;
+    background-color:green;
+    border-radius: 50%;
+}

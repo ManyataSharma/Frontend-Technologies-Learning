@@ -1,0 +1,35 @@
+#heading {
+    color: blue;
+    background-color: yellow;
+}
+#heading {
+    color: blue;
+}
+.headings{
+    color: black;
+}
+
+/* Practice Question 1 */
+#Hello {
+    color: blueviolet;
+}
+
+/* Practice Question 2 */
+.box {
+    margin: 5px;
+    height: 100px;
+    width: 100px;
+    align-items: center;
+    text-align: center;
+    background-color: aquamarine;
+    border: 1px solid black ;
+    color: brown;
+}
+
+/* Practice Question 4 */
+.para {
+    color: red;
+}
+.newPara {
+    background-color: aqua;
+}

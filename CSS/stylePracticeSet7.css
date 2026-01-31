@@ -1,0 +1,9 @@
+div{
+    width:100px;
+    height:100px;
+    background-size: cover;
+    background-image: url("sea_image.jpg.jpg");
+    position: relative;
+    left:400px;
+
+}
